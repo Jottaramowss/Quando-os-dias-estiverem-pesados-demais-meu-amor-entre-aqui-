@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para a Mulher da Minh Vida♥</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="intro">
+        <div class="intro-content">
+            <span class="pre-title">Respira fundo...</span>
+            <h1>Oi, meu amor.</h1>
+            <p>Eu sei que o mundo lá fora está barulhento e cansativo. <br> Criei este lugar para ser o nosso silêncio. Você aceita entrar?</p>
+            <button onclick="entrar()">Sim, eu aceito</button>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">J ♥ J</div>
+        <nav>
+            <a href="#home">Início</a>
+            <a href="#galeria">Retratos</a>
+            <a href="#buque">O seu Jardim</a>
+            <a href="#carta">Meu Coração</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="contador-container">
+                    <span>Há exatos</span>
+                    <div id="dias">0</div>
+                    <span>dias, minha vida ficou mais bonita porque você chegou.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="section">
+            <div class="section-header">
+                <h2>Fragmentos de Nós</h2>
+                <p>Porque cada foto carrega um pedaço da nossa paz.</p>
+            </div>
+            <div class="galeria-grid">
+                <div class="foto-frame"><img src="img/ela mesmo.jpeg" alt="Você"></div>
+                <div class="foto-frame"><img src="img/ela e eu.jpeg" alt="Nós"></div>
+                <div class="foto-frame"><img src="img/eu e ela.jpeg" alt="Nós dois"></div>
+                <div class="foto-frame"><img src="img/fofos.jpeg" alt="Amor"></div>
+                <div class="foto-frame"><img src="img/Nossss.jpeg" alt="Juntos"></div>
+                     <div class="foto-frame"><img src="img/elaaaa.jpeg" alt="Juntos"></div>
+                          <div class="foto-frame"><img src="img/Elaa pra crlh.jpeg" alt="Juntos"></div>
+                               <div class="foto-frame"><img src="img/dnv.jpeg" alt="Juntos"></div>
+                                    
+                                         <div class="foto-frame"><img src="img/seu jeito.jpeg" alt="Juntos"></div>
+                                              <div class="foto-frame"><img src="img/nosss.jpeg" alt="Juntos"></div>
+                                                   <div class="foto-frame"><img src="img/Inicio.jpeg" alt="Juntos"></div>
+
+            </div>
+        </section>
+
+        <section id="buque" class="section">
+            <div class="section-header">
+                <h2>Um Presente que Nunca Murcha</h2>
+                <p>Escolha as flores que você quer que enfeitem o nosso dia hoje.</p>
+            </div>
+            
+            <div class="seletor-flores">
+                <div class="flor-btn" onclick="addFlor('img/girassol.png')">
+                    <img src="img/girassol.png">
+                    <span>Afeição</span>
+                </div>
+                <div class="flor-btn" onclick="addFlor('img/lirio.png')">
+                    <img src="img/lirio.png">
+                    <span>Paz</span>
+                </div>
+                <div class="flor-btn" onclick="addFlor('img/rosa.png')">
+                    <img src="img/rosa.png">
+                    <span>Luz</span>
+                </div>
+                <div class="flor-btn" onclick="addFlor('img/tulipa.png')">
+                    <img src="img/tulipa.png">
+                    <span>Pureza</span>
+                </div>
+            </div>
+
+            <div class="cenario-buque">
+                <div id="vaso-container">
+                    <div id="flores-render"></div> 
+                    <div class="vaso-vidro">
+                        <div class="reflexo"></div>
+                        <div class="agua"></div>
+                    </div>
+                </div>
+            </div>
+            <button class="btn-clean" onclick="limparVaso()">Reiniciar o Jardim</button>
+        </section>
+
+        <section id="carta" class="section">
+            <div class="envelope-wrapper">
+                <div class="envelope" onclick="abrirCarta(this)">
+                    <div class="envelope-flap"></div>
+                    <div class="card">
+                        <div class="card-text">
+                            <h3>Para a Minha princesa,</h3>
+                            <p>Eu sei que os últimos dias não têm sido fáceis. O peso da rotina às vezes tenta apagar o brilho que só você tem.</p>
+                            <p>Queria que você soubesse que eu sou o seu cais. Quando as ondas estiverem muito altas, você pode sempre ancorar aqui.</p>
+                            <p>Este site é só um pequeno lembrete de que você é amada, admirada e que eu estou aqui, em cada detalhe, por você.</p>
+                            <p>Descansa o seu coração aqui um pouquinho.</p>
+                            <p class="assinatura">Com todo o amor do mundo,<br><strong>Seu Tomatinho</strong></p>
+                        </div>
+                    </div>
+                </div>
+                <p class="legenda-carta">Toque no envelope para ler</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido com amor por Tomatinho para A minha princesa ♥</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
